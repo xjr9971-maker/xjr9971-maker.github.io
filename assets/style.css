@@ -1,0 +1,12 @@
+:root{--bg:#fbfaf7;--ink:#20231f;--muted:#687064;--line:#e4e0d4;--accent:#386641;--accent2:#f2cc8f;--card:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.75}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:920px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--line);background:rgba(251,250,247,.94);position:sticky;top:0;backdrop-filter:blur(8px)}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0;gap:16px}.brand{font-weight:800;color:var(--ink);font-size:20px}.nav nav{display:flex;gap:18px;font-size:15px}
+.hero{padding:64px 0 36px}.eyebrow{color:var(--accent);font-weight:700;letter-spacing:.08em}.hero h1{font-size:clamp(36px,7vw,64px);line-height:1.12;margin:10px 0 16px}.lead{font-size:20px;color:var(--muted);max-width:720px}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:28px 0}.pillar{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}.pillar strong{font-size:28px;color:var(--accent)}
+.posts{display:grid;gap:16px;padding:12px 0 56px}.post{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}.post h2{margin:6px 0 8px;line-height:1.35}.meta{color:var(--muted);font-size:14px}.tag{display:inline-block;background:#edf3ed;color:var(--accent);border-radius:999px;padding:2px 10px;font-size:13px;font-weight:700}
+article{max-width:760px;margin:0 auto;padding:48px 20px 72px}article h1{font-size:clamp(32px,6vw,50px);line-height:1.2;margin:12px 0}article h2{margin-top:38px;line-height:1.35}article li{margin:6px 0}blockquote{border-left:4px solid var(--accent2);margin:24px 0;padding:4px 0 4px 18px;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:14px}
+@media(max-width:700px){.pillars{grid-template-columns:1fr}.nav{align-items:flex-start;flex-direction:column}.hero{padding-top:40px}}
